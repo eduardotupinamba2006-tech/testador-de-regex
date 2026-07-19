@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testador de Regex</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Testador de Regex</h1>
+
+    <div class="pattern-row">
+      <span class="slash">/</span>
+      <input type="text" id="pattern" placeholder="seu padrão aqui" value="\d+">
+      <span class="slash">/</span>
+      <input type="text" id="flags" placeholder="flags" value="g" maxlength="6">
+    </div>
+    <p id="error" class="error"></p>
+
+    <textarea id="test-string" rows="6" placeholder="Cole aqui o texto para testar...">Contato: joão123@email.com ou (11) 98765-4321. Pedido #4521 confirmado.</textarea>
+
+    <div class="preview" id="preview"></div>
+
+    <div class="results">
+      <h3>Correspondências (<span id="match-count">0</span>)</h3>
+      <ul id="matches"></ul>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
